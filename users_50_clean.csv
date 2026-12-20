@@ -1,0 +1,52 @@
+user_id,full_name,email,role,department,manager_id,assigned_region,managed_tables,status,hire_date
+USR-051,Trần Văn Mới (Chờ duyệt),moi.tv@saigonflex.vn,Staff,Xử lý Đơn hàng - East,USR-008,East,"orders, order_items",Active,2026-12-10
+USR-004,Lê Thị Thanh Hà,ha.ltt@saigonflex.vn,Director,Khối Vận hành & Đơn hàng,NONE,All,"orders, order_items, geography, sales",Active,2016-11-01
+USR-005,Phạm Quốc Bảo,bao.pq@saigonflex.vn,Director,Khối Sản phẩm & Giá vốn,NONE,All,"products, sales, order_items",Active,2017-01-10
+USR-006,Đoàn Minh Châu,chau.dm@saigonflex.vn,Director,Khối Marketing & Tăng trưởng,NONE,All,"promotions, web_traffic, customers, sales",Active,2017-03-01
+USR-007,Lưu Trọng Nghĩa,nghia.lt@saigonflex.vn,Director,Khối CSKH & Đổi trả,NONE,All,"returns, customers, orders",Active,2017-06-15
+USR-008,Vũ Đức Anh,anh.vd@saigonflex.vn,Leader,Vận hành Đơn hàng - Vùng East,USR-004,East,"orders, order_items, geography",Active,2017-08-01
+USR-009,Đặng Thu Thảo,thao.dt@saigonflex.vn,Leader,Vận hành Đơn hàng - Vùng Central,USR-004,Central,"orders, order_items, geography",Active,2018-01-20
+USR-010,Ngô Quốc Việt,viet.nq@saigonflex.vn,Leader,Vận hành Đơn hàng - Vùng West,USR-004,West,"orders, order_items, geography",Active,2018-03-10
+USR-011,Hoàng Gia Huy,huy.hg@saigonflex.vn,Leader,Danh mục & Giá - Streetwear & GenZ,USR-005,All,"products, order_items",Active,2018-05-05
+USR-012,Trần Mỹ Linh,linh.tm@saigonflex.vn,Leader,Danh mục & Giá - Casual & Outdoor,USR-005,All,"products, order_items",Active,2018-07-18
+USR-013,Bùi Ngọc Mai,mai.bn@saigonflex.vn,Leader,Khuyến mãi & Tối ưu Đơn hàng,USR-006,All,"promotions, order_items",Active,2018-09-12
+USR-014,Phan Tuấn Anh,anh.pt@saigonflex.vn,Leader,Traffic & Phát triển Khách hàng,USR-006,All,"web_traffic, customers",Active,2019-01-08
+USR-015,Đỗ Tuấn Kiệt,kiet.dt@saigonflex.vn,Leader,CSKH & Đổi trả - Vùng East,USR-007,East,"returns, customers, orders",Active,2019-03-14
+USR-016,Võ Kim Ngân,ngan.vk@saigonflex.vn,Leader,CSKH & Đổi trả - Vùng Central,USR-007,Central,"returns, customers, orders",Active,2019-05-22
+USR-017,Hồ Đăng Khoa,khoa.hd@saigonflex.vn,Leader,CSKH & Đổi trả - Vùng West,USR-007,West,"returns, customers, orders",Active,2019-08-01
+USR-018,Ngô Thị Lan,lan.nt@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng East,USR-008,East,"orders, order_items",Active,2019-10-01
+USR-019,Nguyễn Văn Đức,duc.nv@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng East,USR-008,East,"orders, order_items",Active,2020-01-15
+USR-020,Lê Thị Bích Ngọc,ngoc.ltb@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng East,USR-008,East,"orders, order_items",Active,2020-04-10
+USR-021,Trần Quang Huy,huy.tq@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng East,USR-008,East,"orders, order_items",Active,2020-07-05
+USR-022,Lý Văn Hùng,hung.lv@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng Central,USR-009,Central,"orders, order_items",Active,2019-11-12
+USR-023,Phan Thị Thu Hiền,hien.ptt@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng Central,USR-009,Central,"orders, order_items",Active,2020-02-18
+USR-024,Đinh Công Minh,minh.dc@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng Central,USR-009,Central,"orders, order_items",Active,2020-06-01
+USR-025,Vũ Thị Phương Anh,anh.vtp@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng Central,USR-009,Central,"orders, order_items",Active,2021-01-10
+USR-026,Trịnh Minh Thư,thu.tm@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng West,USR-010,West,"orders, order_items",Active,2020-03-01
+USR-027,Bùi Thanh Sang,sang.bt@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng West,USR-010,West,"orders, order_items",Active,2020-08-19
+USR-028,Nguyễn Hoàng Yến,yen.nh@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng West,USR-010,West,"orders, order_items",Active,2021-02-22
+USR-029,Đặng Quốc Bảo,bao.dq@saigonflex.vn,Staff,Xử lý Đơn hàng - Vùng West,USR-010,West,"orders, order_items",Active,2021-05-14
+USR-030,Phan Thanh Tùng,tung.pt@saigonflex.vn,Staff,Quản trị Danh mục - Streetwear & GenZ,USR-011,All,products,Active,2020-05-18
+USR-031,Lê Minh Nguyệt,nguyet.lm@saigonflex.vn,Staff,Quản trị Danh mục - Streetwear & GenZ,USR-011,All,products,Active,2020-10-12
+USR-032,Trương Gia Bảo,bao.tg@saigonflex.vn,Staff,Quản trị Danh mục - Streetwear & GenZ,USR-011,All,products,Active,2021-04-03
+USR-033,Võ Hồng Nhung,nhung.vh@saigonflex.vn,Staff,Quản trị Danh mục - Casual & Outdoor,USR-012,All,products,Active,2020-09-01
+USR-034,Nguyễn Hữu Tài,tai.nh@saigonflex.vn,Staff,Quản trị Danh mục - Casual & Outdoor,USR-012,All,products,Active,2021-03-11
+USR-035,Phạm Thu Trang,trang.pt@saigonflex.vn,Staff,Quản trị Danh mục - Casual & Outdoor,USR-012,All,products,Active,2021-09-20
+USR-036,Đinh Quang Khải,khai.dq@saigonflex.vn,Staff,Vận hành Khuyến mãi,USR-013,All,"promotions, order_items",Active,2021-01-12
+USR-037,Hoàng Thị Thanh Vân,van.htt@saigonflex.vn,Staff,Vận hành Khuyến mãi,USR-013,All,"promotions, order_items",Active,2021-06-08
+USR-038,Lý Minh Khôi,khoi.lm@saigonflex.vn,Staff,Vận hành Khuyến mãi,USR-013,All,"promotions, order_items",Active,2021-11-15
+USR-039,Nguyễn Thảo Vy,vy.nt@saigonflex.vn,Staff,Phân tích Traffic & Khách hàng,USR-014,All,"web_traffic, customers",Active,2021-04-25
+USR-040,Trần Đức Thắng,thang.td@saigonflex.vn,Staff,Phân tích Traffic & Khách hàng,USR-014,All,"web_traffic, customers",Active,2021-10-05
+USR-041,Vũ Hải Đăng,dang.vh@saigonflex.vn,Staff,Phân tích Traffic & Khách hàng,USR-014,All,"web_traffic, customers",Active,2022-02-14
+USR-042,Dương Bảo Ngọc,ngoc.db@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng East,USR-015,East,"returns, customers",Active,2021-06-20
+USR-043,Nguyễn Quốc Thịnh,thinh.nq@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng East,USR-015,East,"returns, customers",Active,2021-12-01
+USR-044,Phạm Khánh Linh,linh.pk@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng East,USR-015,East,"returns, customers",Active,2022-04-10
+USR-045,Hồ Sỹ Nguyên,nguyen.hs@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng Central,USR-016,Central,"returns, customers",Active,2022-03-05
+USR-046,Lê Thị Kim Chi,chi.ltk@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng Central,USR-016,Central,"returns, customers",Active,2022-07-18
+USR-047,Đỗ Minh Tuấn,tuan.dm@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng Central,USR-016,Central,"returns, customers",Active,2022-11-02
+USR-048,Ngô Phương Thảo,thao.np@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng West,USR-017,West,"returns, customers",Active,2022-05-12
+USR-049,Trần Văn Phúc,phuc.tv@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng West,USR-017,West,"returns, customers",Active,2022-09-25
+USR-050,Bùi Thị Thu Hà,ha.btt@saigonflex.vn,Staff,CSKH & Hoàn trả - Vùng West,USR-017,West,"returns, customers",Active,2023-01-16
+USR-001,Nguyễn Minh Quân,quan.nm@saigonflex.vn,Sysadmin,IT & Hạ tầng CSDL,NONE,All,"Tất cả 10 bảng (DB Schema, Backup, IAM)",Active,2016-10-01
+USR-002,Trần Hoàng Nam,nam.th@saigonflex.vn,Sysadmin,IT & Kỹ thuật Dữ liệu (ETL),USR-001,All,"sales, web_traffic, orders, order_items",Active,2017-04-12
+USR-003,Phạm Thanh Sơn,son.pt@saigonflex.vn,Sysadmin,IT & Kiểm soát Chất lượng Dữ liệu,USR-001,All,"customers, geography, products, promotions, returns, users",Active,2018-09-01
