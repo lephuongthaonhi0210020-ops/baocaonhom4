@@ -1902,13 +1902,27 @@ def commit_data(csv_text, enrich, save, path):
 def pdf_bytes(df, title):
     from fpdf import FPDF
     from matplotlib import font_manager
+
+    font_path = font_manager.findfont("DejaVu Sans")
+    font_bold_path = font_manager.findfont("DejaVu Sans:weight=bold")
+
     pdf = FPDF(orientation="L")
-    pdf.add_font("dv", "", font_manager.findfont("DejaVu Sans"))
-    pdf.add_page(); pdf.set_font("dv", size=13); pdf.cell(0, 10, title, new_x="LMARGIN", new_y="NEXT")
-    pdf.set_font("dv", size=8)
-    with pdf.table() as table:
-        for row in [list(df.columns)] + df.astype(str).values.tolist():
-            table.row(row)
+    pdf.add_font("dv", "", font_path)
+    pdf.add_font("dv", "B", font_bold_path)
+    pdf.add_page()
+    pdf.set_font("dv", "B", size=13)
+    pdf.cell(0, 10, str(title), new_x="LMARGIN", new_y="NEXT")
+    pdf.set_font("dv", "", size=8)
+
+    with pdf.table(first_row_as_headings=True) as table:
+        header = table.row()
+        for col in df.columns:
+            header.cell(str(col))
+        for _, r in df.iterrows():
+            row = table.row()
+            for val in r:
+                row.cell(str(val))
+
     return bytes(pdf.output())
 
 def export_buttons(df, name, user):
