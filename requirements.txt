@@ -5,7 +5,8 @@ plotly
 scikit-learn
 matplotlib
 fpdf2
-openpyxlstreamlit
+openpyxl
+streamlit
 pandas
 numpy
 plotly
